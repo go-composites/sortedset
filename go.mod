@@ -3,8 +3,8 @@ module github.com/go-composites/sortedset
 go 1.27.1
 
 require (
-	github.com/go-composites/array v0.0.0-20261201101940-6e4bd71ed5af
-	github.com/go-composites/error v0.0.0-20261129154636-04297b092b70
+	github.com/go-composites/array v0.0.0-20261212113936-161563f31a25
+	github.com/go-composites/error v0.0.0-20261210101038-26b1806a5448
 	github.com/go-composites/result v0.0.0-20261201102602-d01bf3019126
 	github.com/onsi/ginkgo/v2 v2.36.0
 	github.com/onsi/gomega v1.45.0
